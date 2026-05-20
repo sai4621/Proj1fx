@@ -1,0 +1,15 @@
+{
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "bin",
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx-swt.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.base.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.controls.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.fxml.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.graphics.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.media.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.swing.jar",
+    "/Users/RaviM/Desktop/javafx-sdk-20.0.1/lib/javafx.web.jar"
+  ]
+}
